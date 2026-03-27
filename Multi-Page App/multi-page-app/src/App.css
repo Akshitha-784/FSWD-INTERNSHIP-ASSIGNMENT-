@@ -1,0 +1,20 @@
+nav {
+  background: #3498db;
+  padding: 15px;
+}
+
+nav h2 {
+  color: white;
+}
+
+ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
